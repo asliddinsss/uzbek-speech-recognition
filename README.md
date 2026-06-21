@@ -1,4 +1,4 @@
-# 🎙️ Uzbek Speech Recognition
+# Uzbek Speech Recognition
 ### Fine-tuning Whisper & Wav2Vec2 for Automatic Speech Recognition in Uzbek
 
 ![Python](https://img.shields.io/badge/Python-3.9+-blue?style=flat-square&logo=python)
@@ -11,7 +11,7 @@
 
 ---
 
-## 📌 Problem Statement
+## Problem Statement
 
 Automatic Speech Recognition (ASR) for Uzbek lags far behind major world languages. OpenAI's Whisper supports Uzbek only weakly in its base multilingual training — word error rates are high on real-world audio. This project closes that gap by fine-tuning two model families directly on Uzbek speech data and comparing their performance, cost, and generalization.
 
@@ -24,7 +24,7 @@ Automatic Speech Recognition (ASR) for Uzbek lags far behind major world languag
 
 ---
 
-## 📊 Results
+## Results
 
 | Model | Training Data | WER ↓ | CER ↓ |
 |---|---|---|---|
@@ -46,7 +46,7 @@ Automatic Speech Recognition (ASR) for Uzbek lags far behind major world languag
 
 ---
 
-## 🗂️ Repository Structure
+## Repository Structure
 
 ```
 uzbek-speech-recognition/
@@ -85,7 +85,7 @@ uzbek-speech-recognition/
 
 ---
 
-## 📦 Datasets
+## Datasets
 
 | Dataset | Hours | Speakers | Source |
 |---|---|---|---|
@@ -96,11 +96,11 @@ USC was selected as the primary training set because it is manually checked and 
 
 ---
 
-## 🚀 Quick Start
+## Quick Start
 
 ### 1. Clone the repo
 ```bash
-git clone https://github.com/YOUR_USERNAME/uzbek-speech-recognition.git
+git clone https://github.com/asliddinsss/uzbek-speech-recognition.git
 cd uzbek-speech-recognition
 ```
 
@@ -141,7 +141,7 @@ python src/train.py --model whisper --epochs 5 --batch_size 8
 
 ---
 
-## 🧠 Model Architectures
+## Model Architectures
 
 **Wav2Vec2-XLSR-53** — self-supervised speech representation model, fine-tuned with a CTC (Connectionist Temporal Classification) head:
 ```
@@ -167,7 +167,7 @@ Token-level predictions → text
 
 ---
 
-## 📈 Training Details
+## Training Details
 
 | Parameter | Wav2Vec2 | Whisper |
 |---|---|---|
@@ -182,7 +182,7 @@ Token-level predictions → text
 
 ---
 
-## 🌍 Real-World Applications
+## Real-World Applications
 
 - **Accessible transcription** for Uzbek YouTube/podcast content (including my own CS/AI channel)
 - **Voice interfaces** for Uzbek-speaking users currently unsupported by major assistants
@@ -201,7 +201,7 @@ This is **Asliddin Builds #04** — an ongoing series of ML projects applied to 
 
 ---
 
-## 🔮 Future Work
+## Future Work
 
 - [ ] Real-time streaming transcription
 - [ ] Deploy as a HuggingFace Space with live microphone demo
@@ -210,7 +210,7 @@ This is **Asliddin Builds #04** — an ongoing series of ML projects applied to 
 
 ---
 
-## 👤 Author
+## Author
 
 **Asliddin** — Grade 9, Presidential School, Namangan, Uzbekistan
 AI/ML Researcher | APIO Finalist 2025 | TEDx Speaker
